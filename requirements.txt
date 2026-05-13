@@ -1,0 +1,5 @@
+pymupdf>=1.25.4
+pymupdf4llm==0.0.18
+pymupdf-layout>=0.0.1
+boto3>=1.34.0
+botocore[crt]>=1.34.0
